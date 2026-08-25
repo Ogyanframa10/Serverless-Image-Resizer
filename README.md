@@ -44,7 +44,7 @@ Event-driven architecture is the backbone of modern cloud systems — the same p
 
 | Original (`uploads/`) | Thumbnail (`thumbs/`) |
 |---|---|
-| _add screenshot_ | _add screenshot_ |
+| ![uploads](docs/uploads-folder.jpg.jpeg) | ![thumbs](docs/thumbs-folder.jpeg) |
 
 ## Possible extensions
 
